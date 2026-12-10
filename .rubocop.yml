@@ -1,0 +1,35 @@
+plugins:
+  - rubocop-rspec
+
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 3.4
+  Exclude:
+    - 'vendor/**/*'
+    - 'output/**/*'
+
+# コメントとエラー文を日本語で書くため
+Style/AsciiComments:
+  Enabled: false
+
+# クラスの説明は、必要なところにだけ書く
+Style/Documentation:
+  Enabled: false
+
+Metrics/BlockLength:
+  Exclude:
+    - 'spec/**/*'
+
+Metrics/MethodLength:
+  Max: 15
+
+# 入力から出力までを、1つのメソッドで上から順に読めるようにするため
+Metrics/AbcSize:
+  Max: 22
+
+# 1つの実行結果(件数、ファイルの中身、終了コード)をまとめて確かめるため
+RSpec/MultipleExpectations:
+  Max: 4
+
+RSpec/ExampleLength:
+  Max: 15

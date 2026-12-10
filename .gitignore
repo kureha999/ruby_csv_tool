@@ -1,0 +1,7 @@
+output/
+.bundle/
+vendor/bundle/
+coverage/
+.rspec_status
+.DS_Store
+.env
