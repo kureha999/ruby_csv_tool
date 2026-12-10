@@ -147,6 +147,10 @@ RSpec は137件すべて成功、RuboCop の指摘は0件です(2026-12-10 に�
 - テストは外部に通信しません。`collect` のテストは、WebMock と自分で書いた小さな HTML を使います。
 - GitHub Actions で、Push のたびに RSpec と RuboCop を Ruby 3.4 と 4.0 で実行します。
 
+![GitHub Actions の成功画面。Status は Success で、Ruby 3.4 と Ruby 4.0 の両方に成功の印が付いている](docs/images/05_ci.png)
+
+最新の結果は [Actions のページ](https://github.com/kureha999/ruby_csv_tool/actions)で見られます。
+
 ## フォルダの構成と使用技術
 
 ```
