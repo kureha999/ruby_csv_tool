@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<!-- 表紙(docs/images/00_cover.png)の元。中の画面は、実際に記録した 01_clean.png の一部 -->
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1600px; height: 1200px; padding: 56px 64px; background: #f6f3ec; color: #1f2430;
+         font-family: "Hiragino Sans", sans-serif; overflow: hidden; }
+  .name { font-size: 30px; font-weight: 600; color: #a3281e; }
+  h1 { font-size: 68px; line-height: 1.3; font-weight: 800; margin: 8px 0 26px; }
+  ul { display: flex; gap: 24px; padding: 0; list-style: none; margin-bottom: 28px; }
+  li { flex: 1; background: #fff; border-top: 8px solid #a3281e; padding: 22px 26px 24px; }
+  li b { display: block; font-size: 40px; margin-bottom: 8px; }
+  li span { font-size: 25px; line-height: 1.5; display: block; }
+  .label { font-size: 28px; font-weight: 700; margin: 0 0 10px; }
+  .screen { background: #1e1e2e; border-radius: 10px; padding: 14px 0; margin-bottom: 24px; }
+  .screen div { background: url(../images/01_clean.png) no-repeat; background-size: 1600px auto; }
+  .screen .before { height: 229px; background-position: -32px -134px; }
+  .screen .after { height: 200px; background-position: -32px -706px; }
+</style>
+<p class="name">csvtool ― Ruby 製のコマンドラインツール</p>
+<h1>CSV の手直しと集計、<br>Web からの一覧集めを自動化</h1>
+<ul>
+  <li><b>整える</b><span>日付・電話番号・カナを統一<br>重複も見つける</span></li>
+  <li><b>集計する</b><span>分類ごと・月ごとに<br>件数と合計を出す</span></li>
+  <li><b>集める</b><span>Web ページの一覧を<br>CSV にまとめる</span></li>
+</ul>
+<p class="label">加工前(実際の実行画面・データは架空)</p>
+<div class="screen"><div class="before"></div></div>
+<p class="label">加工後</p>
+<div class="screen"><div class="after"></div></div>
+</html>
