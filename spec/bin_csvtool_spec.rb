@@ -68,7 +68,7 @@ RSpec.describe 'bin/csvtool' do # rubocop:disable RSpec/DescribeClass
       'ページ数が 0' => [%w[collect -o out.csv --pages 0], /1 以上の数/],
       'ページ数が数字ではない' => [%w[collect -o out.csv --pages abc], /オプションの値が正しくありません: --pages abc/]
     }.each do |name, (arguments, message)|
-      it "#{name}ときは、日本語で原因を表示し、終了コード 1 で終わる" do
+      it "「#{name}」のエラーは、日本語で原因を表示し、終了コード 1 で終わる" do
         write_file('in.csv', "氏名\nA\n")
         out, err, code = run_csvtool(*arguments)
         expect([out, code]).to eq ['', 1]
